@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rule The Exchange</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+}
+
+.hero {
+  min-height: 100vh;
+  padding: 60px 20px;
+  background: linear-gradient(180deg, #5db3f1, #4a74d1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 50px;
+}
+
+.cards {
+  display: flex;
+  gap: 30px;
+  max-width: 1000px;
+  width: 100%;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #ffffff;
+  color: #333;
+  width: 420px;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.card p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #666;
+}
+
+.icon {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.cta {
+  margin-top: 70px;
+}
+
+.cta h2 {
+  font-size: 32px;
+  font-weight: 500;
+  margin-bottom: 30px;
+}
+
+.cta button {
+  background: #2ecc71;
+  border: none;
+  padding: 15px 40px;
+  border-radius: 30px;
+  font-size: 16px;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.cta button:hover {
+  background: #27ae60;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .card {
+    width: 100%;
+    max-width: 500px;
+  }
+}
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <h1 class="title">Rule The Exchange</h1>
+
+    <div class="cards">
+      <div class="card">
+        <div class="icon">
+          📘
+        </div>
+        <h3>Knowledge Base</h3>
+        <p>
+          Sharpen up your trading know-how with our comprehensive Knowledge
+          Base containing helpful instructions and tutorials.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="icon">
+          💬
+        </div>
+        <h3>24/7 Support</h3>
+        <p>
+          We're here for you when you need us with 24/7 Support via both live
+          chat and help desk.
+        </p>
+      </div>
+    </div>
+
+    <div class="cta">
+      <h2>You'll wonder how you ever<br/>lived without us</h2>
+      <button>Get Started for Free</button>
+    </div>
+  </section>
+</body>
+</html>
